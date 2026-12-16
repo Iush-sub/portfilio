@@ -734,7 +734,7 @@ tr:nth-child(even){
 .popup-modal {
     position: relative;
 
-    background:  rgb(55,105,197);
+    background:  rgba(141, 211, 243, 0.521);
     color: #202b3c;
 
     width: 100%;
@@ -775,8 +775,8 @@ tr:nth-child(even){
 .popup-modal button {
     margin-top: 12px;
 
-    background: rgba(55, 105, 197, 0.9);
-    color: white;
+    background: rgba(141, 211, 243, 0.521);
+    color: rgb(255, 255, 255);
 
     border: none;
     border-radius: 9px;
@@ -791,7 +791,7 @@ tr:nth-child(even){
 }
 
 .popup-modal button:hover {
-    background: rgb(35, 83, 169);
+    background: rgba(251, 251, 252, 0.521);
     transform: translateY(-2px);
     box-shadow: 0 5px 15px rgba(55, 105, 197, 0.25);
 }
